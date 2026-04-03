@@ -2,8 +2,9 @@
 
 ##  Live Links
 
-*  Frontend: https://your-frontend.streamlit.app
-*  Backend API: https://your-backend.onrender.com/docs
+*  Frontend: http://localhost:8501/
+*  Backend API: https://finance-tracker-fastapi-streamlit.onrender.com/
+*  Backend API docs: https://finance-tracker-fastapi-streamlit.onrender.com/docs
 
 ---
 
@@ -47,7 +48,7 @@ Database (SQLite)
 ### 1. Clone Repo
 
 ```bash
-git clone https://github.com/<your-username>/finance-tracker
+git clone https://github.com/tiwarianushkaa/finance-tracker
 cd finance-tracker
 ```
 
